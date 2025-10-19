@@ -1,0 +1,23 @@
+ nav{
+    text-align: center;
+    text-decoration: black;
+    text-shadow: 10px;
+    color: white;
+    border: 1px solid black;
+    background: linear-gradient(white,pink,yellow,rgb(133, 194, 133),white);
+    transition-duration: 1s;
+   }
+   .card1{
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 30px;
+    height: 70px;
+    text-align: center;
+   }
+   button{
+    border-radius: 50px;
+    border: 2px solid black;
+   }
+   button:hover{
+    color: crimson;
+   }

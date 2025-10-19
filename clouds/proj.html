@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      animation: bgcolorchange 10s infinite;
+    }
+    @keyframes bgcolorchange {
+      0% {
+        background-color: pink;
+      }
+      25% {
+        background-color: rgb(212, 255, 212);
+      }
+      50% {
+        background-color: lightblue;
+      }
+      75% {
+        background-color: rgb(248, 248, 201);
+      }
+      100% {
+        background-color: pink;
+      }
+    }
+    nav {
+      font-size: 22px;
+      text-align: center;
+      border-bottom-left-radius: 20%;
+      border-top-right-radius: 20%;
+      text-shadow: 10px;
+      padding-top: 45px;
+      width: 100%;
+      height: 100px;
+      color: white;
+      background-image: linear-gradient(gray, lavender, gray);
+    }
+    .main0 {
+      display: flex;
+      flex-direction: row;
+      transition: 0.5s ease;
+    }
+    .main {
+      display: flex;
+      flex-direction: row;
+    }
+    .main2 {
+      display: flex;
+      flex-direction: row;
+    }
+    .main3 {
+      display: flex;
+      flex-direction: row;
+    }
+    .card1 {
+      border: 2px solid black;
+      margin: 30px;
+      font-style: italic;
+      align-items: end;
+      border-radius: 20px;
+      width: 248px;
+      box-shadow: 0 15px 20px pink;
+      height: 310px;
+      transition: 0.6s ease;
+      cursor: pointer;
+      text-align: center;
+      background-image: linear-gradient(pink, rgb(169, 212, 236), pink);
+    }
+    .card1:hover {
+      transform: scale(1.1);
+    }
+    img {
+      border-radius: 16px;
+    }
+    h2 {
+      text-align: center;
+      padding-bottom: 20px;
+    }
+    a {
+      text-decoration: none;
+    }
+    button {
+      border: 3px solid black;
+      border-radius: 20px;
+      align-items: baseline;
+      text-align: center;
+      font-size: 17px;
+    }
+    button:hover {
+      color: rgb(112, 236, 112);
+    }
+    button::after {
+      color: gray;
+    }
+    .card2 {
+      width: 250px;
+      height: 310px;
+      border: 2px solid black;
+      text-align: center;
+      margin: 30px;
+      transition: 0.6s ease;
+      box-shadow: 0 20px 15px rgb(191, 253, 191);
+      border-radius: 20px;
+      font-style: italic;
+      background-image: linear-gradient(
+        rgb(191, 253, 191),
+        rgb(231, 170, 231),
+        rgb(191, 255, 191)
+      );
+    }
+    .card2:hover {
+      transform: scale(1.1);
+    }
+    .card3 {
+      width: 250px;
+      height: 330px;
+      font-style: italic;
+      margin: 30px;
+      box-shadow: 0 20px 15px rgb(240, 211, 157);
+      text-align: center;
+      transition: 0.6s ease;
+      border: 2px solid black;
+      border-radius: 20px;
+      background-image: linear-gradient(
+        rgb(240, 211, 157),
+        lavender,
+        rgb(240, 200, 126)
+      );
+    }
+    .card3:hover {
+      transform: scale(1.1);
+    }
+    .card4 {
+      width: 250px;
+      height: 310px;
+      border: 2px solid black;
+      border-radius: 20px;
+      box-shadow: 0 20px 15px rgb(202, 126, 126);
+      font-style: italic;
+      margin: 30px;
+      transition: 0.6s ease;
+      text-align: center;
+      background-image: linear-gradient(
+        rgb(211, 131, 131),
+        rgb(241, 241, 144),
+        rgb(202, 126, 126)
+      );
+    }
+    .card4:hover {
+      transform: scale(1.1);
+    }
+    .card5 {
+      width: 250px;
+      height: 310px;
+      margin: 30px;
+      box-shadow: 0 20px 15px rgb(129, 97, 97);
+      font-style: italic;
+      transition: 0.6s ease;
+      border-radius: 20px;
+      border: 2px solid black;
+      text-align: center;
+      background-image: linear-gradient(
+        rgb(129, 81, 81),
+        rgb(130, 130, 187),
+        rgb(129, 97, 97)
+      );
+    }
+    .card5:hover {
+      transform: scale(1.1);
+    }
+    .card6 {
+      border: 2px solid black;
+      border-radius: 20px;
+      margin: 30px;
+      width: 250px;
+      box-shadow: 0 20px 15px gray;
+      height: 310px;
+      transition: 0.6s ease;
+      font-style: italic;
+      text-align: center;
+      background-image: linear-gradient(gray, rgb(65, 52, 52), gray);
+    }
+    .card6:hover {
+      transform: scale(1.1);
+    }
+    .card7 {
+      border: 2px solid black;
+      margin: 30px;
+      font-style: italic;
+      align-items: end;
+      border-radius: 20px;
+      width: 248px;
+      box-shadow: 0 20px 15px rgb(163, 255, 163);
+      height: 310px;
+      transition: 0.6s ease;
+      text-align: center;
+      background-image: linear-gradient(
+        rgb(163, 253, 163),
+        rgb(175, 236, 236),
+        rgb(163, 255, 163)
+      );
+    }
+    .card7:hover {
+      transform: scale(1.1);
+    }
+    .card8 {
+      border: 2px solid black;
+      margin: 30px;
+      font-style: italic;
+      align-items: end;
+      border-radius: 20px;
+      width: 248px;
+      box-shadow: 0 20px 15px rgb(238, 238, 107);
+      height: 310px;
+      transition: 0.6s ease;
+      text-align: center;
+      background-image: linear-gradient(white, rgb(238, 238, 107), white);
+    }
+    .card8:hover {
+      transform: scale(1.1);
+    }
+    .card9 {
+      border: 2px solid black;
+      margin: 30px;
+      font-style: italic;
+      align-items: end;
+      border-radius: 20px;
+      width: 248px;
+      box-shadow: 0 20px 15px rgb(157, 157, 233);
+      height: 310px;
+      transition: 0.6s ease;
+      text-align: center;
+      background-image: linear-gradient(
+        rgb(157, 157, 209),
+        rgb(224, 161, 172),
+        rgb(157, 157, 233)
+      );
+    }
+    .card9:hover {
+      transform: scale(1.1);
+    }
+    .card10 {
+      border: 2px solid black;
+      margin: 30px;
+      transition: 0.6s ease;
+      font-style: italic;
+      align-items: end;
+      border-radius: 20px;
+      width: 248px;
+      box-shadow: 0 20px 15px rgb(121, 73, 73);
+      height: 310px;
+      text-align: center;
+      background-image: linear-gradient(
+        rgb(121, 86, 86),
+        rgb(106, 227, 231),
+        rgb(121, 73, 73)
+      );
+    }
+    .card10:hover {
+      transform: scale(1.1);
+    }
+  </style>
+  <body>
+    <nav>
+      <h1>CLOUD CONCEPT</h1>
+    </nav>
+    <div class="main0">
+      <div class="card1">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c1.jpeg"
+          alt="card1"
+          width="247px"
+          height="180px"
+        />
+        <h2>Cloud Intro</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\proj in.html"
+          ><button>Start</button></a
+        >
+      </div>
+      <div class="card2">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c2.png"
+          alt="card2"
+          width="249px"
+          height="180px"
+        />
+        <h2>AWS EC2 Intro</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\aws2.html"
+          ><button>Start</button></a
+        >
+      </div>
+      <div class="card3">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\elastic.png"
+          alt="card3"
+          width="249px"
+          height="180px"
+        />
+        <h2>AWS Elastic Load Balancing</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws1.html"
+          ><button>Start</button></a
+        >
+      </div>
+      <div class="card4">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c4.png"
+          alt="card4"
+          width="250px"
+          height="180px"
+        />
+        <h2>AWS Messaging</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws4.html"
+          ><button>Start</button></a
+        >
+      </div>
+    </div>
+    <div class="main">
+      <div class="card5">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c5.png"
+          alt="card1"
+          width="250px"
+          height="180px"
+        />
+        <h2>AWS SNS & SQS</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws5.html"
+          ><button>Start</button></a
+        >
+      </div>
+      <div class="card6">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c6.jpg"
+          alt="card6"
+          width="250px"
+          height="180px"
+        />
+        <h2>AWS cloud Consepts</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws6.html"
+          ><button>Start</button></a
+        >
+      </div>
+      <div class="card7">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c7.jpg"
+          alt="c7"
+          width="248px"
+          height="180px"
+        />
+        <h2>AWS infrastructure</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws7.html"
+          ><button>Start</button></a
+        >
+      </div>
+      <div class="card8">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c8.jpg"
+          alt="c8"
+          width="248px"
+          height="180px"
+        />
+        <h2>AWS Networking</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws8.html"
+          ><button>Start</button></a
+        >
+      </div>
+    </div>
+    <div class="main2">
+      <div class="card9">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c9.jpg"
+          alt="c9"
+          width="248px"
+          height="180px"
+        />
+        <h2>AWS Storage and DBs</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws9.html"
+          ><button>Start</button></a
+        >
+      </div>
+      <div class="card10">
+        <img
+          src="c:\Users\Lenovo\OneDrive\Desktop\clouds\c10.jpg"
+          alt="c10"
+          width="248px"
+          height="180px"
+        />
+        <h2>AWS Cloud Security</h2>
+        <a href="c:\Users\Lenovo\OneDrive\Desktop\clouds\aws10.html"
+          ><button>Start</button></a
+        >
+      </div>
+    </div>
+  </body>
+</html>
